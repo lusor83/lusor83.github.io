@@ -159,6 +159,25 @@ h3{font-size:1.28rem;margin:10px 0 9px;letter-spacing:-.025em}
 .project-meta:before{content:"●";color:#28bfff;font-size:.7rem}
 .project-link{display:inline-flex;margin-top:16px;color:#6edaff;font-weight:760;font-size:.9rem}
 .project-link:hover{color:#fff}
+.browser-play{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:20px}
+.browser-play small{color:#c3d1e5;line-height:1.45}
+.browser-play .button.primary{color:#031428;background:linear-gradient(135deg,#3faeff,#65dfff)}
+.game-options,.release-feature .game-options{margin-top:14px;gap:10px 16px}
+.project-card .game-options .button{font-size:.9rem;min-height:44px;padding:0 14px}
+.game-options .project-link,.browser-grid .project-link{margin-top:0;align-items:center;min-height:44px}
+.browser-grid .feature{display:flex;flex-direction:column;align-items:flex-start}
+.browser-grid .browser-play{margin-top:auto;padding-top:12px}
+.creator-actions .browser-play{flex-basis:100%;margin:0}
+.kit-card .browser-play{margin-bottom:12px}
+.kit-card .button.secondary{margin-bottom:8px}
+.kit-card h2{font-size:clamp(1.6rem,2.4vw,2rem);overflow-wrap:anywhere}
+.project-topline{flex-wrap:wrap}
+@media(max-width:1200px){
+  .site-header nav{flex-wrap:wrap;justify-content:flex-end;overflow:visible;gap:0 18px}
+  .site-header nav a{padding:12px 0}
+  .site-header nav a:after{bottom:6px}
+  .site-header .nav{gap:12px}
+}
 .project-play-badge{display:flex;width:max-content;margin-top:14px}
 .project-play-badge img{height:42px}
 .status{display:inline-flex;font-size:.67rem;letter-spacing:.1em;font-weight:850;color:#73e4ff;text-transform:uppercase}
@@ -249,6 +268,14 @@ footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--muted);b
   .footer-grid{grid-template-columns:1fr}
 }
 @media(max-width:590px){
+  .site-header{position:relative}
+  .site-header .brand{justify-content:center}
+  .product-hero h1,.press-heading h1,.creator-intro h1{font-size:clamp(2.4rem,13vw,3.5rem)}
+  .product-hero-grid>*,.press-heading>*{min-width:0}
+  .project-topline{gap:6px 12px}
+  .project-card .browser-play .button{width:100%}
+  .game-options .button,.game-options .project-link{min-height:44px}
+  .catalog-jump a{padding:10px 0}
   .container{width:min(calc(100% - 28px),var(--max))}
   .site-header .nav{flex-wrap:wrap;justify-content:center;gap:0;padding-bottom:10px}
   .site-header .nav nav{width:100%;justify-content:center;flex-wrap:wrap;overflow:visible;gap:8px 18px}
